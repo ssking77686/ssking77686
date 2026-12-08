@@ -1,0 +1,25 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Playwright MCP tool artifacts
+.playwright-mcp/
+
+# Local research downloads and superseded experiments
+preview/concepts/
+preview/screenshots/
+preview/profile-preview.html
+preview/research-community/*
+preview/assets/hero-*.svg
+preview/assets/cta-*.svg
+
+# Keep the selected Swiss Bauhaus card and its local preview
+!preview/research-community/swiss-hero-light.svg
+!preview/research-community/swiss-hero-dark.svg
+!preview/research-community/swiss-hero-preview6.png
+!preview/research-community/swiss-hero-view.html
+!preview/research-community/generate_swiss_hero.py
+
+# Logs
+*.log
