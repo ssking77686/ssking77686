@@ -23,3 +23,9 @@ preview/assets/cta-*.svg
 
 # Logs
 *.log
+
+# Local README render preview
+preview/readme-preview.html
+preview/readme-*.png
+preview/assets/activity-*.svg
+preview/assets/swiss-hero-*.svg
