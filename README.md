@@ -32,8 +32,9 @@ I make small tools for books and reading — currently [Chapterbound](https://gi
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ssking77686&amp;bg_color=0A0A0A&amp;color=38BDF8&amp;line=38BDF8&amp;point=F5B700&amp;title_color=F4F4F6&amp;area=true&amp;hide_border=true&amp;days=90&amp;custom_title=Contribution%20Activity" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ssking77686&amp;bg_color=FFFFFF&amp;color=0969DA&amp;line=0969DA&amp;point=D97706&amp;title_color=1F2328&amp;area=true&amp;hide_border=true&amp;days=90&amp;custom_title=Contribution%20Activity" alt="Contribution activity over the last 90 days" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
+    <img src="assets/activity-light.svg" alt="Contribution activity — static snapshot" width="100%" />
   </picture>
 </p>
 

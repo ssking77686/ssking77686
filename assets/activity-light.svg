@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="t d">
+<title id="t">Contribution activity (preview snapshot)</title>
+<desc id="d">A flat weekly contribution area chart for ssking77686, generated locally from public contribution data.</desc>
+<text x="36" y="32" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="900" fill="#1F2328" letter-spacing="0.4">CONTRIBUTION ACTIVITY</text>
+<text x="36" y="50" font-family="Cascadia Code, Consolas, monospace" font-size="9" fill="#59636E" letter-spacing="1.2">SSKING77686 · LAST 12 MONTHS · 539 TOTAL</text>
+<text x="964" y="32" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="8" fill="#59636E" letter-spacing="1.4">STATIC SNAPSHOT</text>
+<line x1="76" y1="196.0" x2="964" y2="196.0" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+<text x="66" y="199.0" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E">0</text>
+<line x1="76" y1="165.0" x2="964" y2="165.0" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+<text x="66" y="168.0" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E">25</text>
+<line x1="76" y1="134.0" x2="964" y2="134.0" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+<text x="66" y="137.0" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E">50</text>
+<line x1="76" y1="103.0" x2="964" y2="103.0" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+<text x="66" y="106.0" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E">74</text>
+<line x1="76" y1="72.0" x2="964" y2="72.0" stroke="#D0D7DE" stroke-width="1" opacity="0.8"/>
+<text x="66" y="75.0" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E">99</text>
+<polygon points="76,196 76.0,196.0 93.1,196.0 110.2,196.0 127.2,196.0 144.3,196.0 161.4,196.0 178.5,196.0 195.5,196.0 212.6,196.0 229.7,196.0 246.8,196.0 263.8,196.0 280.9,196.0 298.0,196.0 315.1,196.0 332.2,196.0 349.2,196.0 366.3,196.0 383.4,196.0 400.5,196.0 417.5,196.0 434.6,196.0 451.7,194.7 468.8,196.0 485.8,188.5 502.9,187.2 520.0,196.0 537.1,108.3 554.2,196.0 571.2,196.0 588.3,196.0 605.4,194.7 622.5,104.6 639.5,145.9 656.6,72.0 673.7,168.4 690.8,196.0 707.8,196.0 724.9,162.2 742.0,196.0 759.1,196.0 776.2,153.4 793.2,158.4 810.3,119.6 827.4,170.9 844.5,178.5 861.5,173.5 878.6,196.0 895.7,187.2 912.8,187.2 929.8,196.0 946.9,196.0 964.0,193.5 964,196" fill="#0969DA" opacity="0.10"/>
+<polyline points="76.0,196.0 93.1,196.0 110.2,196.0 127.2,196.0 144.3,196.0 161.4,196.0 178.5,196.0 195.5,196.0 212.6,196.0 229.7,196.0 246.8,196.0 263.8,196.0 280.9,196.0 298.0,196.0 315.1,196.0 332.2,196.0 349.2,196.0 366.3,196.0 383.4,196.0 400.5,196.0 417.5,196.0 434.6,196.0 451.7,194.7 468.8,196.0 485.8,188.5 502.9,187.2 520.0,196.0 537.1,108.3 554.2,196.0 571.2,196.0 588.3,196.0 605.4,194.7 622.5,104.6 639.5,145.9 656.6,72.0 673.7,168.4 690.8,196.0 707.8,196.0 724.9,162.2 742.0,196.0 759.1,196.0 776.2,153.4 793.2,158.4 810.3,119.6 827.4,170.9 844.5,178.5 861.5,173.5 878.6,196.0 895.7,187.2 912.8,187.2 929.8,196.0 946.9,196.0 964.0,193.5" fill="none" stroke="#0969DA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="656.6" cy="72.0" r="3.6" fill="#D97706"/>
+<circle cx="656.6" cy="72.0" r="7" fill="none" stroke="#D97706" stroke-opacity="0.35"/>
+<text x="127.2" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">JAN</text>
+<text x="212.6" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">FEB</text>
+<text x="280.9" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">MAR</text>
+<text x="349.2" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">APR</text>
+<text x="417.5" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">MAY</text>
+<text x="502.9" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">JUN</text>
+<text x="571.2" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">JUL</text>
+<text x="639.5" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">AUG</text>
+<text x="724.9" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">SEP</text>
+<text x="793.2" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">OCT</text>
+<text x="878.6" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">NOV</text>
+<text x="946.9" y="218" font-family="Cascadia Code, Consolas, monospace" font-size="7.5" fill="#59636E" letter-spacing="0.6">DEC</text>
+<text x="36" y="232" font-family="Cascadia Code, Consolas, monospace" font-size="8" fill="#59636E" letter-spacing="1.2">WEEKLY CONTRIBUTIONS</text>
+<text x="964" y="232" text-anchor="end" font-family="Cascadia Code, Consolas, monospace" font-size="8" fill="#59636E" letter-spacing="1.2">STATIC SVG · MANUALLY UPDATED</text>
+</svg>

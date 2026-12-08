@@ -29,3 +29,7 @@ preview/readme-preview.html
 preview/readme-*.png
 preview/assets/activity-*.svg
 preview/assets/swiss-hero-*.svg
+
+# Local page captures and screenshots
+preview/*.png
+preview/*.json
